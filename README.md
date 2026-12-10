@@ -10,7 +10,7 @@ Building reliable infrastructure, developer platforms, and occasionally things n
 
 **Certified:** GCP Professional Cloud Architect · KCNA
 
-**Projects:** [NYC Affordability](https://nyc-affordability.com) · [Next Chapter](https://github.com/lafronzt/next-chapter) · [Presidential Vibes](https://presidential-vibes.cloudybyte.gay)
+**Projects:** [NYC Affordability](https://nyc-affordability.com) · [Next Chapter](https://github.com/lafronzt/next-chapter) · [Team Memory](https://github.com/team-memory/team-memory)
 
 **Beyond code:** 🏓 Pickleball · ✈️ Aviation · 🚇 Transit · 🏛️ History
 
